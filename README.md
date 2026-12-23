@@ -1,1 +1,131 @@
+# Hand Skeleton Tracker
 
+**Accurate hand landmarks for egocentric scenes.**
+
+Deepixel Hand Skeleton Tracker SDK detects hands and estimates 21 hand landmarks with left/right handedness from images. It supports first-person hand gestures and hand–object interactions, providing hand pose information for applications such as smart-glasses interaction.
+
+Selected examples of first-person gestures and hand–object interactions. Each image shows **Deepixel (left)** and **MediaPipe Lite (right)** on the same input, using the same skeleton colors. Left/Right labels indicate each model's predicted handedness.
+
+The input scenes are AI-generated; skeletons and handedness labels are actual model predictions. These examples have no ground-truth annotations and illustrate qualitative differences, separately from the benchmark scores below.
+
+![Deepixel and MediaPipe Lite hand landmark predictions during smartphone interaction](docs/images/wide_angle_smartphone_and_two_hands.jpg)
+
+![Index-finger gesture from a smart-glasses-style viewpoint](docs/images/smart_glasses_pov_right_hand_tap.jpg)
+
+![Forward-pointing hand in a workshop, with model-predicted handedness](docs/images/right_hand_pointing_at_workshop.jpg)
+
+![V-sign hand landmark comparison in an office](docs/images/right_hand_v_sign_in_office.jpg)
+
+![Open-palm and pinch poses with model-predicted handedness](docs/images/open_hand_and_pinch_above_table.jpg)
+
+![Hand landmark comparison with fingers partially hidden by a mug](docs/images/hand_holding_mug_at_wooden_desk.jpg)
+
+## Performance
+
+### 1. Speed
+
+Speed measurements are pending. Blank cells will be filled after device testing.
+
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Device</th>
+      <th rowspan="2">Model</th>
+      <th colspan="2">Palm detection</th>
+      <th colspan="2">Hand landmark</th>
+    </tr>
+    <tr>
+      <th>Inference time (ms)</th>
+      <th>CPU usage (%)</th>
+      <th>Inference time (ms/hand)</th>
+      <th>CPU usage (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="2">Galaxy Fold3<br/><sub>Snapdragon 888</sub></td>
+      <td><strong>Deepixel</strong></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>MediaPipe Lite</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td rowspan="2">Galaxy S22<br/><sub>Snapdragon 8 Gen 1</sub></td>
+      <td><strong>Deepixel</strong></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>MediaPipe Lite</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- TODO: Fill measurements for each model stage and document the actual device/OS, input resolution, backend, thread count, warm-up and averaging method, timing scope, and CPU usage measurement method. -->
+
+### 2. Accuracy
+
+Deepixel achieves a **20.37 percentage-point improvement in PCK@diag0.05** over MediaPipe Lite on the evaluated egocentric test set.
+
+<table>
+  <thead>
+    <tr>
+      <th>Test dataset</th>
+      <th>Model</th>
+      <th>PCK@10px ↑</th>
+      <th>PCK@20px ↑</th>
+      <th>PCK@diag0.05 ↑</th>
+      <th>Mean error (px) ↓</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="2">OneHand10K<br/><sub>1,703 images</sub></td>
+      <td><strong>Deepixel</strong></td>
+      <td align="right"><strong>51.56%</strong></td>
+      <td align="right"><strong>71.46%</strong></td>
+      <td align="right"><strong>69.60%</strong></td>
+      <td align="right"><strong>16.64</strong></td>
+    </tr>
+    <tr>
+      <td>MediaPipe Lite</td>
+      <td align="right">46.96%</td>
+      <td align="right">62.80%</td>
+      <td align="right">61.23%</td>
+      <td align="right">16.82</td>
+    </tr>
+    <tr>
+      <td rowspan="2">HINT EPICK<br/><sub>1,906 images</sub></td>
+      <td><strong>Deepixel</strong></td>
+      <td align="right">14.24%</td>
+      <td align="right"><strong>34.75%</strong></td>
+      <td align="right"><strong>75.48%</strong></td>
+      <td align="right"><strong>96.48</strong></td>
+    </tr>
+    <tr>
+      <td>MediaPipe Lite</td>
+      <td align="right"><strong>14.75%</strong></td>
+      <td align="right">31.05%</td>
+      <td align="right">55.11%</td>
+      <td align="right">107.25</td>
+    </tr>
+  </tbody>
+</table>
+
+PCK measures the percentage of annotated keypoints within the stated threshold. **diag0.05** uses 5% of the full evaluation image diagonal. Missing predictions count as failures. Mean error averages finite matched coordinates only and excludes missing predictions. Pixel errors depend on image resolution and should not be compared across datasets.
+
+Image-diagonal normalization is used because the available hand ground-truth annotations are incomplete, preventing a reliable, consistent hand-size reference across samples. Only annotated keypoints are scored. These image-normalized scores are not directly comparable with PCK normalized by hand bounding boxes or anatomical distances. The relative tolerance also depends on how much of the image the hand occupies.
