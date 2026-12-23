@@ -24,6 +24,8 @@ The input scenes are AI-generated; skeletons and handedness labels are actual mo
 
 ### 1. Speed
 
+> **Note:** GPU Usage is **0%** (Only CPU Inference is used).
+
 Speed measurements are pending. Blank cells will be filled after device testing.
 
 <table>
@@ -74,6 +76,8 @@ Speed measurements are pending. Blank cells will be filled after device testing.
     </tr>
   </tbody>
 </table>
+
+Performance was measured on each device using Deepixel’s in-house benchmarking app. Inference time reflects only internal model execution, excluding preprocessing and postprocessing.
 
 <!-- TODO: Fill measurements for each model stage and document the actual device/OS, input resolution, backend, thread count, warm-up and averaging method, timing scope, and CPU usage measurement method. -->
 
