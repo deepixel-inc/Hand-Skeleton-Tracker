@@ -45,32 +45,32 @@ The input scenes are AI-generated; skeletons and handedness labels are actual mo
     <tr>
       <td rowspan="2" align="left" valign="middle">Galaxy Fold3<br/><sub>Snapdragon 888</sub></td>
       <td align="left"><strong>Deepixel</strong></td>
-      <td align="right"><strong>4.37 ms</strong><br/><sub>⚡ 3.29× faster</sub></td>
-      <td align="right">1.63%</td>
-      <td align="right"><strong>5.71 ms</strong><br/><sub>⚡ 1.29× faster</sub></td>
-      <td align="right">2.13%</td>
+      <td align="right"><strong>5.83 ms</strong><br/><sub>⚡ 2.37× faster</sub></td>
+      <td align="right">2.38%</td>
+      <td align="right"><strong>5.69 ms</strong><br/><sub>⚡ 1.15× faster</sub></td>
+      <td align="right">2.33%</td>
     </tr>
     <tr>
       <td align="left">MediaPipe Lite</td>
-      <td align="right">14.37ms</td>
-      <td align="right">5.34%</td>
-      <td align="right">7.35ms</td>
-      <td align="right">2.74%</td>
+      <td align="right">13.79 ms</td>
+      <td align="right">5.69%</td>
+      <td align="right">6.56 ms</td>
+      <td align="right">2.73%</td>
     </tr>
     <tr>
       <td rowspan="2" align="left" valign="middle">Galaxy S22<br/><sub>Snapdragon 8 Gen 1</sub></td>
       <td align="left"><strong>Deepixel</strong></td>
-      <td align="right"><strong>4.63 ms</strong><br/><sub>⚡ 2.61× faster</sub></td>
-      <td align="right">1.73%</td>
-      <td align="right"><strong>4.38 ms</strong><br/><sub>⚡ 1.39× faster</sub></td>
-      <td align="right">1.66%</td>
+      <td align="right"><strong>4.89 ms</strong><br/><sub>⚡ 2.59× faster</sub></td>
+      <td align="right">2.40%</td>
+      <td align="right"><strong>4.63 ms</strong><br/><sub>⚡ 1.39× faster</sub></td>
+      <td align="right">2.29%</td>
     </tr>
     <tr>
       <td align="left">MediaPipe Lite</td>
-      <td align="right">12.08ms</td>
-      <td align="right">4.49%</td>
-      <td align="right">6.09ms</td>
-      <td align="right">2.26%</td>
+      <td align="right">12.66 ms</td>
+      <td align="right">6.21%</td>
+      <td align="right">6.42 ms</td>
+      <td align="right">3.14%</td>
     </tr>
   </tbody>
 </table>
@@ -79,7 +79,7 @@ Speedup is calculated as MediaPipe Lite inference time divided by Deepixel infer
 
 Performance was measured on each device using Deepixel’s in-house benchmarking app. Inference time reflects only internal model execution, excluding preprocessing and postprocessing.
 
-Benchmarking app for Android (TensorFlow Lite 2.17): [arm64-v8a APK](https://github.com/deepixel-inc/Tflite-Benchmark-Program/releases/download/v1/app-tflite217-arm64-v8a-release.apk) · [armeabi-v7a APK](https://github.com/deepixel-inc/Tflite-Benchmark-Program/releases/download/v1/app-tflite217-armeabi-v7a-release.apk).
+Deepixel TFLite Profiler for Android (v0.1.0): [arm64-v8a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v0.1.0/Deepixel-TFLite-Profiler-arm64-v8a.apk) · [armeabi-v7a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v0.1.0/Deepixel-TFLite-Profiler-armeabi-v7a.apk).
 
 <!-- TODO: Fill measurements for each model stage and document the actual device/OS, input resolution, backend, thread count, warm-up and averaging method, timing scope, and CPU usage measurement method. -->
 
