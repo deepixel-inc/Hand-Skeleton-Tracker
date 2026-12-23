@@ -26,58 +26,60 @@ The input scenes are AI-generated; skeletons and handedness labels are actual mo
 
 > **Note:** GPU Usage is **0%** (Only CPU Inference is used).
 
-Speed measurements are pending. Blank cells will be filled after device testing.
-
 <table>
   <thead>
     <tr>
-      <th rowspan="2">Device</th>
-      <th rowspan="2">Model</th>
-      <th colspan="2">Palm detection</th>
-      <th colspan="2">Hand landmark</th>
+      <th align="center" rowspan="2">Device</th>
+      <th align="center" rowspan="2">Model</th>
+      <th align="center" colspan="2">Palm detection</th>
+      <th align="center" colspan="2">Hand landmark</th>
     </tr>
     <tr>
-      <th>Inference time (ms)</th>
-      <th>CPU usage (%)</th>
-      <th>Inference time (ms/hand)</th>
-      <th>CPU usage (%)</th>
+      <th align="center">Inference time (ms)</th>
+      <th align="center">CPU usage (%)</th>
+      <th align="center">Inference time (ms/hand)</th>
+      <th align="center">CPU usage (%)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2">Galaxy Fold3<br/><sub>Snapdragon 888</sub></td>
-      <td><strong>Deepixel</strong></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td rowspan="2" align="left" valign="middle">Galaxy Fold3<br/><sub>Snapdragon 888</sub></td>
+      <td align="left"><strong>Deepixel</strong></td>
+      <td align="right"><strong>4.37 ms</strong><br/><sub>⚡ 3.29× faster</sub></td>
+      <td align="right">1.63%</td>
+      <td align="right"><strong>5.71 ms</strong><br/><sub>⚡ 1.29× faster</sub></td>
+      <td align="right">2.13%</td>
     </tr>
     <tr>
-      <td>MediaPipe Lite</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td align="left">MediaPipe Lite</td>
+      <td align="right">14.37ms</td>
+      <td align="right">5.34%</td>
+      <td align="right">7.35ms</td>
+      <td align="right">2.74%</td>
     </tr>
     <tr>
-      <td rowspan="2">Galaxy S22<br/><sub>Snapdragon 8 Gen 1</sub></td>
-      <td><strong>Deepixel</strong></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td rowspan="2" align="left" valign="middle">Galaxy S22<br/><sub>Snapdragon 8 Gen 1</sub></td>
+      <td align="left"><strong>Deepixel</strong></td>
+      <td align="right"><strong>4.63 ms</strong><br/><sub>⚡ 2.61× faster</sub></td>
+      <td align="right">1.73%</td>
+      <td align="right"><strong>4.38 ms</strong><br/><sub>⚡ 1.39× faster</sub></td>
+      <td align="right">1.66%</td>
     </tr>
     <tr>
-      <td>MediaPipe Lite</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td align="left">MediaPipe Lite</td>
+      <td align="right">12.08ms</td>
+      <td align="right">4.49%</td>
+      <td align="right">6.09ms</td>
+      <td align="right">2.26%</td>
     </tr>
   </tbody>
 </table>
 
+Speedup is calculated as MediaPipe Lite inference time divided by Deepixel inference time on the same device, separately for each model stage.
+
 Performance was measured on each device using Deepixel’s in-house benchmarking app. Inference time reflects only internal model execution, excluding preprocessing and postprocessing.
+
+Benchmarking app for Android (TensorFlow Lite 2.17): [arm64-v8a APK](https://github.com/deepixel-inc/Tflite-Benchmark-Program/releases/download/v1/app-tflite217-arm64-v8a-release.apk) · [armeabi-v7a APK](https://github.com/deepixel-inc/Tflite-Benchmark-Program/releases/download/v1/app-tflite217-armeabi-v7a-release.apk).
 
 <!-- TODO: Fill measurements for each model stage and document the actual device/OS, input resolution, backend, thread count, warm-up and averaging method, timing scope, and CPU usage measurement method. -->
 
