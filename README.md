@@ -46,9 +46,9 @@ The input scenes are AI-generated; skeletons and handedness labels are actual mo
       <td rowspan="2" align="left" valign="middle">Galaxy Fold3<br/><sub>Snapdragon 888</sub></td>
       <td align="left"><strong>Deepixel</strong></td>
       <td align="right"><strong>5.83 ms</strong><br/><sub>⚡ 2.37× faster</sub></td>
-      <td align="right">2.38%</td>
+      <td align="right"><strong>2.38%</strong><br/><sub>↓ 58.2% lower</sub></td>
       <td align="right"><strong>5.69 ms</strong><br/><sub>⚡ 1.15× faster</sub></td>
-      <td align="right">2.33%</td>
+      <td align="right"><strong>2.33%</strong><br/><sub>↓ 14.7% lower</sub></td>
     </tr>
     <tr>
       <td align="left">MediaPipe Lite</td>
@@ -61,9 +61,9 @@ The input scenes are AI-generated; skeletons and handedness labels are actual mo
       <td rowspan="2" align="left" valign="middle">Galaxy S22<br/><sub>Snapdragon 8 Gen 1</sub></td>
       <td align="left"><strong>Deepixel</strong></td>
       <td align="right"><strong>4.89 ms</strong><br/><sub>⚡ 2.59× faster</sub></td>
-      <td align="right">2.40%</td>
+      <td align="right"><strong>2.40%</strong><br/><sub>↓ 61.4% lower</sub></td>
       <td align="right"><strong>4.63 ms</strong><br/><sub>⚡ 1.39× faster</sub></td>
-      <td align="right">2.29%</td>
+      <td align="right"><strong>2.29%</strong><br/><sub>↓ 27.1% lower</sub></td>
     </tr>
     <tr>
       <td align="left">MediaPipe Lite</td>
@@ -72,10 +72,25 @@ The input scenes are AI-generated; skeletons and handedness labels are actual mo
       <td align="right">6.42 ms</td>
       <td align="right">3.14%</td>
     </tr>
+    <tr>
+      <td rowspan="2" align="left" valign="middle">iPhone 12 Pro<br/><sub>A14 Bionic</sub></td>
+      <td align="left"><strong>Deepixel</strong></td>
+      <td align="right"><strong>4.18 ms</strong><br/><sub>⚡ 2.70× faster</sub></td>
+      <td align="right"><strong>2.15%</strong><br/><sub>↓ 63.1% lower</sub></td>
+      <td align="right"><strong>3.56 ms</strong><br/><sub>⚡ 1.50× faster</sub></td>
+      <td align="right"><strong>1.84%</strong><br/><sub>↓ 32.8% lower</sub></td>
+    </tr>
+    <tr>
+      <td align="left">MediaPipe Lite</td>
+      <td align="right">11.30 ms</td>
+      <td align="right">5.82%</td>
+      <td align="right">5.33 ms</td>
+      <td align="right">2.74%</td>
+    </tr>
   </tbody>
 </table>
 
-Speedup is calculated as MediaPipe Lite inference time divided by Deepixel inference time on the same device, separately for each model stage.
+Speedup is calculated as MediaPipe Lite inference time divided by Deepixel inference time on the same device, separately for each model stage. CPU usage reduction is calculated as (MediaPipe Lite − Deepixel) / MediaPipe Lite × 100, on the same device and model stage.
 
 Performance was measured on each device using Deepixel’s in-house benchmarking app. Inference time reflects only internal model execution, excluding preprocessing and postprocessing.
 
