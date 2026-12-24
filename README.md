@@ -111,7 +111,7 @@ Performance was measured on each device using Deepixel’s [in-house benchmarkin
 
 Deepixel TFLite Profiler for Android (v1.0.0): [arm64-v8a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v1.0.0/Deepixel-TFLite-Profiler-arm64-v8a.apk) · [armeabi-v7a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v1.0.0/Deepixel-TFLite-Profiler-armeabi-v7a.apk).
 
-Deepixel TFLite Profiler for iOS: [Join the TestFlight beta](https://testflight.apple.com/join/xm2pMVJj).
+Deepixel TFLite Profiler for iOS: [Download via TestFlight](https://testflight.apple.com/join/xm2pMVJj).
 
 <!-- TODO: Fill measurements for each model stage and document the actual device/OS, input resolution, backend, thread count, warm-up and averaging method, timing scope, and CPU usage measurement method. -->
 
