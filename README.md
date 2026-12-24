@@ -87,6 +87,21 @@ The input scenes are AI-generated; skeletons and handedness labels are actual mo
       <td align="right">5.33 ms</td>
       <td align="right">2.74%</td>
     </tr>
+    <tr>
+      <td rowspan="2" align="left" valign="middle">iPhone 14 Pro<br/><sub>A16 Bionic</sub></td>
+      <td align="left"><strong>Deepixel</strong></td>
+      <td align="right"><strong>3.64 ms</strong><br/><sub>⚡ 2.71× faster</sub></td>
+      <td align="right"><strong>1.88%</strong><br/><sub>↓ 62.8% lower</sub></td>
+      <td align="right"><strong>3.12 ms</strong><br/><sub>⚡ 1.67× faster</sub></td>
+      <td align="right"><strong>1.60%</strong><br/><sub>↓ 33.6% lower</sub></td>
+    </tr>
+    <tr>
+      <td align="left">MediaPipe Lite</td>
+      <td align="right">9.85 ms</td>
+      <td align="right">5.06%</td>
+      <td align="right">5.22 ms</td>
+      <td align="right">2.41%</td>
+    </tr>
   </tbody>
 </table>
 
