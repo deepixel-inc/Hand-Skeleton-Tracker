@@ -92,7 +92,7 @@ The input scenes are AI-generated; skeletons and handedness labels are actual mo
 
 Speedup is calculated as MediaPipe Lite inference time divided by Deepixel inference time on the same device, separately for each model stage. CPU usage reduction is calculated as (MediaPipe Lite − Deepixel) / MediaPipe Lite × 100, on the same device and model stage.
 
-Performance was measured on each device using Deepixel’s in-house benchmarking app. Inference time reflects only internal model execution, excluding preprocessing and postprocessing.
+Performance was measured on each device using Deepixel’s [in-house benchmarking app](https://github.com/deepixel-inc/TFLite-Profiler-App-Public). Inference time reflects only internal model execution, excluding preprocessing and postprocessing.
 
 Deepixel TFLite Profiler for Android (v0.1.0): [arm64-v8a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v0.1.0/Deepixel-TFLite-Profiler-arm64-v8a.apk) · [armeabi-v7a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v0.1.0/Deepixel-TFLite-Profiler-armeabi-v7a.apk).
 
