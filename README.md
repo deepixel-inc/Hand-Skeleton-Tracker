@@ -94,7 +94,7 @@ Speedup is calculated as MediaPipe Lite inference time divided by Deepixel infer
 
 Performance was measured on each device using Deepixel’s [in-house benchmarking app](https://github.com/deepixel-inc/TFLite-Profiler-App-Public). Inference time reflects only internal model execution, excluding preprocessing and postprocessing.
 
-Deepixel TFLite Profiler for Android (v0.1.0): [arm64-v8a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v0.1.0/Deepixel-TFLite-Profiler-arm64-v8a.apk) · [armeabi-v7a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v0.1.0/Deepixel-TFLite-Profiler-armeabi-v7a.apk).
+Deepixel TFLite Profiler for Android (v1.0.0): [arm64-v8a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v1.0.0/Deepixel-TFLite-Profiler-arm64-v8a.apk) · [armeabi-v7a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v1.0.0/Deepixel-TFLite-Profiler-armeabi-v7a.apk).
 
 The iOS version of Deepixel TFLite Profiler will be available through TestFlight.
 
